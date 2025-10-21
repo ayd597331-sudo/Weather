@@ -1,0 +1,101 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.didDiv {
+  width: 100%;
+  height: 100vh;
+  background-image: linear-gradient(
+    to top,
+    rgb(100, 120, 255),
+    rgb(90, 140, 255),
+    rgb(110, 150, 255)
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 0;
+}
+.didDiv .weather-cont {
+  width: 400px;
+  background-image: linear-gradient(
+    rgb(255, 255, 255, 0.2),
+    rgb(255, 255, 255, 0.2),
+    rgb(255, 255, 255, 0.3),
+    rgb(255, 255, 255, 0.3)
+  );
+  box-shadow: 0px 0px 0px;
+  position: relative;
+  transition: 0.3s ease;
+  z-index: 1;
+  border-radius: 10px;
+}
+.didDiv .weather-cont::before {
+  content: "";
+  width: 150px;
+  height: 150px;
+  background-color: rgb(255, 255, 255, 0.2);
+  border-radius: 50%;
+  position: absolute;
+  top: 40%;
+  left: 100%;
+  margin: -75px;
+  z-index: -1;
+}
+.didDiv .weather-cont::after {
+  content: "";
+  width: 150px;
+  height: 150px;
+  background-color: rgb(255, 255, 255, 0.2);
+  border-radius: 50%;
+  position: absolute;
+  top: 100%;
+  left: 0%;
+  margin: -75px;
+  z-index: 0;
+}
+.didDiv .weather-cont input[type="text"] {
+  width: 60%;
+  padding: 5px;
+  margin: 20px 20px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid rgb(255, 255, 255, 0.3);
+  outline: none;
+  color: #fff;
+  transition: 0.3s;
+}
+.didDiv .weather-cont input::placeholder {
+  color: rgb(255, 255, 255, 0.8);
+}
+.didDiv .weather-cont input:focus {
+  border-bottom: 1px solid rgb(255, 255, 255);
+}
+.didDiv .weather-cont .weatherData {
+  margin: 20px 0;
+  color: #fff;
+  text-align: center;
+  transition: 0.3s;
+}
+.didDiv .weather-cont .weatherData .citeName {
+  font-size: 30px;
+  font-weight: 900;
+}
+.didDiv .weather-cont .weatherData .citeMain {
+  margin: 20px 0;
+}
+.didDiv .weather-cont .weatherData .citeImg {
+  width: 120px;
+}
+.didDiv .weather-cont .weatherData .citeTemp {
+  font-size: 40px;
+  position: relative;
+}
+.didDiv .weather-cont .weatherData .citeTemp span {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 10px;
+  position: absolute;
+  top: 0;
+}
